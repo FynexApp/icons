@@ -52,6 +52,12 @@ const SECOND_BATCH = `
 `.trim().split(/\s+/)
 const FYNEX_PORTS = ['Currency', 'EarthAmericas', 'EarthAsia', 'EarthEurope', 'Euro', 'EuroArea', 'JapaneseYen', 'Krona', 'Map', 'Percent', 'PoundSterling', 'SwissFranc', 'Ribbon', 'Maximize2']
 
+/** The third batch, by lucide file name: the icons of the Fynex control center app. */
+const CONTROL_CENTER = `
+  hard-drive laptop link network pc-case power power-off radar radio router scroll-text smartphone
+  square-terminal sunrise watch
+`.trim().split(/\s+/)
+
 /** `grid-3x3` becomes `Grid3x3`, as lucide names it. */
 const pascal = (slug: string) => slug.replace(/(^|-)(\w)/g, (_, _dash, letter: string) => letter.toUpperCase())
 
@@ -94,6 +100,15 @@ describe('icon set', () => {
     expect(SECOND_BATCH).toHaveLength(131)
     const listed = new Set(ICON_CATALOG.flatMap((item) => [item.name, ...item.aliases]))
     for (const name of [...SECOND_BATCH.map(pascal), ...FYNEX_PORTS]) {
+      expect((Icons as Record<string, unknown>)[name], `${name} is exported`).toBeDefined()
+      expect(listed.has(name), `${name} is in the catalog`).toBe(true)
+    }
+  })
+
+  it('exports every icon of the control center batch and lists it in the catalog', () => {
+    expect(CONTROL_CENTER).toHaveLength(15)
+    const listed = new Set(ICON_CATALOG.flatMap((item) => [item.name, ...item.aliases]))
+    for (const name of CONTROL_CENTER.map(pascal)) {
       expect((Icons as Record<string, unknown>)[name], `${name} is exported`).toBeDefined()
       expect(listed.has(name), `${name} is in the catalog`).toBe(true)
     }

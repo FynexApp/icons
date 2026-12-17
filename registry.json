@@ -2838,6 +2838,87 @@
       }
     },
     {
+      "name": "link",
+      "type": "registry:component",
+      "title": "Link",
+      "description": "The two links pull apart and click back together.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/link.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/link.tsx"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "meta": {
+        "component": "Link",
+        "aliases": []
+      }
+    },
+    {
+      "name": "power",
+      "type": "registry:component",
+      "title": "Power",
+      "description": "The button is pressed and the ring closes.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/power.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/power.tsx"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "meta": {
+        "component": "Power",
+        "aliases": []
+      }
+    },
+    {
+      "name": "power-off",
+      "type": "registry:component",
+      "title": "Power Off",
+      "description": "The slash draws itself across the button.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/power-off.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/power-off.tsx"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "meta": {
+        "component": "PowerOff",
+        "aliases": []
+      }
+    },
+    {
       "name": "chart-line",
       "type": "registry:component",
       "title": "Chart Line",
@@ -4535,6 +4616,87 @@
       }
     },
     {
+      "name": "hard-drive",
+      "type": "registry:component",
+      "title": "Hard Drive",
+      "description": "The activity lights blink.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/hard-drive.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/hard-drive.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "component": "HardDrive",
+        "aliases": []
+      }
+    },
+    {
+      "name": "network",
+      "type": "registry:component",
+      "title": "Network",
+      "description": "The links draw themselves, then the nodes appear.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/network.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/network.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "component": "Network",
+        "aliases": []
+      }
+    },
+    {
+      "name": "scroll-text",
+      "type": "registry:component",
+      "title": "Scroll Text",
+      "description": "The lines of text write themselves.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/scroll-text.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/scroll-text.tsx"
+        }
+      ],
+      "categories": [
+        "data"
+      ],
+      "meta": {
+        "component": "ScrollText",
+        "aliases": []
+      }
+    },
+    {
       "name": "loader-circle",
       "type": "registry:component",
       "title": "Loader Circle",
@@ -5459,6 +5621,87 @@
       ],
       "meta": {
         "component": "ShieldOff",
+        "aliases": []
+      }
+    },
+    {
+      "name": "radar",
+      "type": "registry:component",
+      "title": "Radar",
+      "description": "The beam sweeps a full turn and the blips flash.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/radar.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/radar.tsx"
+        }
+      ],
+      "categories": [
+        "status"
+      ],
+      "meta": {
+        "component": "Radar",
+        "aliases": []
+      }
+    },
+    {
+      "name": "radio",
+      "type": "registry:component",
+      "title": "Radio",
+      "description": "The waves broadcast from the inside out.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/radio.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/radio.tsx"
+        }
+      ],
+      "categories": [
+        "status"
+      ],
+      "meta": {
+        "component": "Radio",
+        "aliases": []
+      }
+    },
+    {
+      "name": "router",
+      "type": "registry:component",
+      "title": "Router",
+      "description": "The waves light up and the port lights blink.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/router.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/router.tsx"
+        }
+      ],
+      "categories": [
+        "status"
+      ],
+      "meta": {
+        "component": "Router",
         "aliases": []
       }
     },
@@ -7409,6 +7652,87 @@
       }
     },
     {
+      "name": "laptop",
+      "type": "registry:component",
+      "title": "Laptop",
+      "description": "The hinge draws itself across the base.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/laptop.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/laptop.tsx"
+        }
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "meta": {
+        "component": "Laptop",
+        "aliases": []
+      }
+    },
+    {
+      "name": "pc-case",
+      "type": "registry:component",
+      "title": "Pc Case",
+      "description": "The power light blinks.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/pc-case.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/pc-case.tsx"
+        }
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "meta": {
+        "component": "PcCase",
+        "aliases": []
+      }
+    },
+    {
+      "name": "square-terminal",
+      "type": "registry:component",
+      "title": "Square Terminal",
+      "description": "The prompt nudges forward and the cursor blinks.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/square-terminal.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/square-terminal.tsx"
+        }
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "meta": {
+        "component": "SquareTerminal",
+        "aliases": []
+      }
+    },
+    {
       "name": "anchor",
       "type": "registry:component",
       "title": "Anchor",
@@ -8512,6 +8836,87 @@
       ],
       "meta": {
         "component": "Ribbon",
+        "aliases": []
+      }
+    },
+    {
+      "name": "smartphone",
+      "type": "registry:component",
+      "title": "Smartphone",
+      "description": "The phone buzzes.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/smartphone.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/smartphone.tsx"
+        }
+      ],
+      "categories": [
+        "objects"
+      ],
+      "meta": {
+        "component": "Smartphone",
+        "aliases": []
+      }
+    },
+    {
+      "name": "sunrise",
+      "type": "registry:component",
+      "title": "Sunrise",
+      "description": "The arrow climbs and the sun rises over the horizon.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/sunrise.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/sunrise.tsx"
+        }
+      ],
+      "categories": [
+        "objects"
+      ],
+      "meta": {
+        "component": "Sunrise",
+        "aliases": []
+      }
+    },
+    {
+      "name": "watch",
+      "type": "registry:component",
+      "title": "Watch",
+      "description": "The hands go round once.",
+      "author": "Fynex <https://fynexapp.com>",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://icons.fynexapp.com/r/icons-core.json"
+      ],
+      "files": [
+        {
+          "path": "src/icons/watch.tsx",
+          "type": "registry:component",
+          "target": "@components/fynex-icons/icons/watch.tsx"
+        }
+      ],
+      "categories": [
+        "objects"
+      ],
+      "meta": {
+        "component": "Watch",
         "aliases": []
       }
     }
