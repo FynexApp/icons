@@ -10,9 +10,9 @@
 
 Animated SVG icons for React, with one motion grammar for the whole set.
 
-- **310 icons** drawn on the lucide grid (24 x 24, stroke 2, round caps, `currentColor`), with the same names and props as `lucide-react`, plus a few Fynex originals (the krona sign, the euro area, three globes).
+- **325 icons** drawn on the lucide grid (24 x 24, stroke 2, round caps, `currentColor`), with the same names and props as `lucide-react`, plus a few Fynex originals (the krona sign, the euro area, three globes).
 - **A plain SVG at rest.** The `motion` elements are mounted only while a gesture plays, then unmounted, so a long table of icons costs about what static SVGs cost.
-- **One grammar, not 310 ideas.** Every gesture comes from the same handful of motion factories, with the same durations, curves and amplitudes. A set that moves as one family, not a gallery of effects.
+- **One grammar, not 325 ideas.** Every gesture comes from the same handful of motion factories, with the same durations, curves and amplitudes. A set that moves as one family, not a gallery of effects.
 - **Triggers that fit a design system.** Icons play on their own hover, on the hover of the button or menu row that contains them, or on demand (`animate`, `loop`, `animateOnTap`, `animateOnView`).
 - **Accessible by default.** Decorative unless labelled, still under `prefers-reduced-motion`, no fake hover on touch screens.
 - **Two ways to install.** An npm package (ESM, typed, tree-shakable), or a shadcn registry that copies the source into your app.
@@ -281,7 +281,7 @@ Generated from `src/catalog.ts` by `npm run generate`.
 
 <!-- icons:start -->
 
-310 icons in 6 families.
+325 icons in 6 families.
 
 ### Arrows and chevrons (38)
 
@@ -328,7 +328,7 @@ Anything that points or turns: an arrow nudges a pixel or two in its own directi
 | `FileDown` | `file-down` | The arrow drops inside the page |  |
 | `Maximize2` | `maximize-2` | The two corners move apart |  |
 
-### Actions (64)
+### Actions (67)
 
 What the user does: each icon mimes its own action (the lid lifts, the check draws itself, the plus turns).
 
@@ -398,8 +398,11 @@ What the user does: each icon mimes its own action (the lid lifts, the check dra
 | `SlidersVertical` | `sliders-vertical` | The three knobs slide | `Sliders` |
 | `ToggleLeft` | `toggle-left` | The knob nudges toward the other side |  |
 | `ToggleRight` | `toggle-right` | The knob nudges toward the other side |  |
+| `Link` | `link` | The two links pull apart and click back together |  |
+| `Power` | `power` | The button is pressed and the ring closes |  |
+| `PowerOff` | `power-off` | The slash draws itself across the button |  |
 
-### Data and charts (62)
+### Data and charts (65)
 
 Lines draw themselves, bars grow, list rows arrive one after another.
 
@@ -467,8 +470,11 @@ Lines draw themselves, bars grow, list rows arrive one after another.
 | `SwissFranc` | `swiss-franc` | The F of the franc draws itself, then its bars |  |
 | `Krona` | `krona` | The arms of the k and the shoulder of the r draw themselves |  |
 | `Currency` | `currency` | The ring of the currency sign tightens and returns |  |
+| `HardDrive` | `hard-drive` | The activity lights blink |  |
+| `Network` | `network` | The links draw themselves, then the nodes appear |  |
+| `ScrollText` | `scroll-text` | The lines of text write themselves |  |
 
-### Status (34)
+### Status (37)
 
 What informs or warns: a light blinks, the bell rings, the exclamation mark shakes its head.
 
@@ -508,8 +514,11 @@ What informs or warns: a light blinks, the bell rings, the exclamation mark shak
 | `Battery` | `battery` | The terminal blinks |  |
 | `CloudOff` | `cloud-off` | A slash strikes through the cloud |  |
 | `ShieldOff` | `shield-off` | A slash strikes through the shield |  |
+| `Radar` | `radar` | The beam sweeps a full turn and the blips flash |  |
+| `Radio` | `radio` | The waves broadcast from the inside out |  |
+| `Router` | `router` | The waves light up and the port lights blink |  |
 
-### Navigation and interface (71)
+### Navigation and interface (74)
 
 The landmarks of an interface: panels, pages, people, tools.
 
@@ -586,8 +595,11 @@ The landmarks of an interface: panels, pages, people, tools.
 | `EarthAmericas` | `earth-americas` | The continents slide, the globe turns |  |
 | `EarthAsia` | `earth-asia` | The continents slide, the globe turns |  |
 | `Map` | `map` | The panels of the map move apart | `MapIcon` |
+| `Laptop` | `laptop` | The hinge draws itself across the base |  |
+| `PcCase` | `pc-case` | The power light blinks |  |
+| `SquareTerminal` | `square-terminal` | The prompt nudges forward and the cursor blinks |  |
 
-### Objects (41)
+### Objects (44)
 
 Everyday things, each doing what the object does: the heart beats, the flame flickers, the rocket takes off.
 
@@ -634,6 +646,9 @@ Everyday things, each doing what the object does: the heart beats, the flame fli
 | `Ticket` | `ticket` | The perforation blinks down the ticket |  |
 | `PartyPopper` | `party-popper` | The popper kicks, the confetti burst out |  |
 | `Ribbon` | `ribbon` | The ribbon swings from its loop |  |
+| `Smartphone` | `smartphone` | The phone buzzes |  |
+| `Sunrise` | `sunrise` | The arrow climbs and the sun rises over the horizon |  |
+| `Watch` | `watch` | The hands go round once |  |
 
 <!-- icons:end -->
 
